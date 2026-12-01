@@ -1,0 +1,33 @@
+                                                   The Jenner System               10:22 Tuesday, December 1, 2026     1
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : var1
+
+                                      Mean          Median         Minimum         Maximum
+                              ------------------------------------------------------------
+                                 4.5000000       4.5000000       1.0000000       8.0000000
+                              ------------------------------------------------------------
+
+                                                   The Jenner System               10:22 Tuesday, December 1, 2026     2
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : var2
+
+                                      Mean          Median         Minimum         Maximum
+                              ------------------------------------------------------------
+                                11.2857143      11.0000000       8.0000000      15.0000000
+                              ------------------------------------------------------------
+
+                                                   The Jenner System               10:22 Tuesday, December 1, 2026     3
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : var1_var2
+
+                                      Mean          Median         Minimum         Maximum
+                              ------------------------------------------------------------
+                                53.2857143      64.0000000      10.0000000      98.0000000
+                              ------------------------------------------------------------
+

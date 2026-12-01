@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_summarise_vars",
+  "source_file": "SAS_code.sas",
+  "source_blob_sha": "7561b8ebe1d3bf6c0cebba144c4dbbad3568cd94",
+  "source_commit": "3282735cba28300fd25ec40179d58c2e87710280",
+  "notes": "Verbatim %summarise_vars macro and call (lines 73-88); mock work.clean_data datalines stands in for the CSV import."
+}

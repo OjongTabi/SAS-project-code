@@ -1,0 +1,83 @@
+                                                   The Jenner System               10:22 Tuesday, December 1, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.CLEAN_DATA 
+                                      Response Variable          response_var    
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        16
+                                         Number of Observations Used        16
+
+                                                    Response Profile              
+                                        Probability modeled is response_var='1'   
+
+                                      Ordered Value  response_var  Total Frequency
+                                      -------------  ------------  ---------------
+                                                  1  1                           8
+                                                  2  0                           8
+
+                                                Class Level Information         
+
+                                                                Design Variables
+                                        Class     Value                         
+                                        --------  ------------  ----------------
+                                        var1      new category                 0
+                                                  old category                 1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                24.181                    21.375
+                                  SC                 24.953                    24.465
+                                  -2 Log L           22.181                    13.375
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      8.8061         3      0.0320
+                                   Score                 6.9936         3      0.0721
+                                   Wald                  3.8756         3      0.2752
+
+                                               Type 3 Analysis of Effects           
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    var1              1           0.3300      0.5657
+                                    var2              1           1.8890      0.1693
+                                    var1_var2         1           0.4112      0.5214
+
+                                        Analysis of Maximum Likelihood Estimates                        
+
+                Parameter                      DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                ---------  ------------  --------  --------  --------------  ---------------  ----------
+                Intercept                       1   -6.8320          5.0421           1.8360      0.1754
+                var1       old category         1   -5.9590         10.3734           0.3300      0.5657
+                var2                            1    0.5941          0.4322           1.8890      0.1693
+                var1_var2                       1    0.6190          0.9653           0.4112      0.5214
+
+                                                 Odds Ratio Estimates                             
+
+                                                                        95% Wald Confidence Limits
+                     Effect                             Point Estimate                            
+                     ---------------------------------  --------------  ------------  ------------
+                     var1 old category vs new category           0.003        <0.001      >999.999
+                     var2                                        1.811         0.776         4.226
+                     var1_var2                                   1.857         0.280        12.316
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      89.1  Somers' D     0.781
+                             Percent Discordant      10.9  Gamma         0.781
+                             Percent Tied             0.0  Tau-a         0.417
+                             Pairs                     64  c             0.891
+

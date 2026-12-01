@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-01T10:25:00Z",
+  "_captured_run_id": "r_6fe37a1fe7834acca40f133ccf209deb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CLEAN_DATA has 16 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

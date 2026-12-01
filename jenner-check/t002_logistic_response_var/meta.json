@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_logistic_response_var",
+  "source_file": "SAS_code.sas",
+  "source_blob_sha": "7561b8ebe1d3bf6c0cebba144c4dbbad3568cd94",
+  "source_commit": "3282735cba28300fd25ec40179d58c2e87710280",
+  "notes": "Verbatim PROC LOGISTIC (lines 90-94); mock work.clean_data datalines with the repo's variable names and class levels."
+}

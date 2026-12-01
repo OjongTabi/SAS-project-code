@@ -1,0 +1,29 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock input standing in for work.clean_data (the repo's CSV is not shipped) */
+5          data work.clean_data;
+6              length var1 $12;
+7              infile datalines dlm='|';
+8              input var1 $ var2 response_var;
+9              var1_var2 = (var1 = 'old category') * var2;
+10             datalines;
+27         ;
+28         run;
+NOTE: DATA WORK.CLEAN_DATA
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: The data set WORK.CLEAN_DATA has 16 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         * Perform logistic regression;
+31         proc logistic data=work.clean_data descending;
+32             class var1(param=ref ref='new category');
+33             model response_var(event='1') = var1 var2 var1_var2;
+34         run;
+NOTE: PROC LOGISTIC data=WORK.CLEAN_DATA
+
